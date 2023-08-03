@@ -16,6 +16,8 @@ git submodule add https://github.com/miiiku/hugo-theme-watermelon ./themes/hugo-
 
 如果你不是`git`用户也可以从[https://github.com/miiiku/hugo-theme-watermelon/archive/refs/heads/main.zip](https://github.com/miiiku/hugo-theme-watermelon/archive/refs/heads/main.zip)下载压缩包解压到你的网站目录下的`theme`文件夹下并重命名`hugo-theme-watermelon-main`为`hugo-theme-watermelon`。
 
+---
+
 ## 应用当前主题为`hugo-theme-watermelon`
 
 
