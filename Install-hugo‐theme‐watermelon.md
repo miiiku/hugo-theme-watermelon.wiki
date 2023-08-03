@@ -1,4 +1,4 @@
-## 下载`kagome`
+## 下载`hugo-theme-watermelon`
 
 从GitHub下载主题并将其添加到网站目录: themes
 
